@@ -1,0 +1,28 @@
+cat <<EOF > .gitignore
+# Go
+bin/
+*.exe
+*.test
+*.out
+**/vendor/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Docker
+*.log
+
+# Swagger
+api/docs/
+EOF
